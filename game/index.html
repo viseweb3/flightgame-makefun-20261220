@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline — Canyon Mail Run</title>
+<meta name="description" content="An original arcade flight game: fly the evening mail over a desert canyon, thread lantern arches, drop parcels on lit pads, and land at the depot before dark.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2a2140; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberline flight game: steer with the mouse or arrow keys, thread the lantern arches, drop mail parcels with Space, and land on the depot strip before dark"></canvas>
+<p id="status" role="status" aria-live="polite">Emberline — Canyon Mail Run. Press Enter or click Take Off to fly tonight's mail route.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
